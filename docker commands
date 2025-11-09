@@ -1,0 +1,18 @@
+Docker setup Practice:
+wsl
+docker version
+mkdir/mnt/d/hello-docker
+cd/mnt/d/hello-docker
+code.
+
+inside app.js
+console.log("your app is running");
+
+Dockerfile
+FROM node:alpine
+COPY ./app
+WORKDIR /app
+CMD node app.js
+
+docker build -t hello-docker
+docker image ls
